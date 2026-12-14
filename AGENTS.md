@@ -1,3 +1,3 @@
 # Profile and medicine reminder
 
-The root [README](README.md) is the GitHub profile. The installable project lives in [medicine-reminder-agent](medicine-reminder-agent/README.md). Follow that guide to create its Python environment or use Docker, configure reminders, and verify a test delivery to an approved recipient. Credentials and live patient or family records belong outside this public repository.
+The root [README](README.md) is the GitHub profile. The installable project lives in [medicine-reminder-agent](medicine-reminder-agent/README.md). Use its Quick start section for the Python virtual environment, configuration and Docker options. Keep provider credentials in the app's local environment and use sample data while checking configuration. Send real reminder calls only when requested by the operator.
